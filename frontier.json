@@ -1,0 +1,12 @@
+{
+  "slug": "riverside-audit",
+  "nodeId": "riverside-audit",
+  "title": "Riverside spending audit",
+  "shortLabel": "Riverside audit",
+  "question": "Where does Riverside's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-riverside-audit",
+  "benchmarkToolsSha": null
+}
